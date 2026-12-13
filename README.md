@@ -11,6 +11,7 @@ Whether you're prototyping models, testing hypotheses, or learning new technique
 
 - [Introduction](#introduction)
 - [Toolbox](TOOLBOX/README.md)
+- [CLASSIC MACHINE LEARNING WITH SCIKIT-LEARN](ML_WITH_SCILEARN/README.md)
 - [Projects & Experiments](#projects--experiments)
   - [Linear Regression](#linear-regression)
   - [Classification](#classification)
