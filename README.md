@@ -10,6 +10,7 @@ Whether you're prototyping models, testing hypotheses, or learning new technique
 ## Table of Contents
 
 - [Introduction](#introduction)
+- [Toolbox](TOOLBOX/README.md)
 - [Projects & Experiments](#projects--experiments)
   - [Linear Regression](#linear-regression)
   - [Classification](#classification)
